@@ -5,7 +5,7 @@
 
 Este repositório reúne projetos práticos desenvolvidos para demonstrar conhecimentos em Engenharia de Dados, programação, bancos de dados, integração e processamento de informações.
 
-Os projetos são desenvolvidos de forma incremental, com foco em aprendizado prático, organização de código, qualidade dos dados e documentação técnica.
+Os projetos são desenvolvidos de forma incremental, com foco em aprendizado prático, qualidade dos dados, automação de processos, organização de código e documentação técnica.
 
 ## Tecnologias
 
@@ -23,18 +23,18 @@ Os projetos são desenvolvidos de forma incremental, com foco em aprendizado pr�
 
 | Projeto | Descrição | Status |
 |---|---|---|
-| 01 - Pipeline ETL | Controle de jornada de funcionários com Python e PostgreSQL | Concluído |
-| 02 - Data Warehouse | Modelagem dimensional | Planejado |
-| 03 - Apache Airflow | Orquestração de processos | Planejado |
-| 04 - Análise de Dados | Indicadores e consultas SQL | Planejado |
-| 05 - Cloud | Engenharia de dados em nuvem | Planejado |
+| 01 - Pipeline ETL | Extração, transformação e carga de dados de controle de jornada com Python e PostgreSQL | Concluído |
+| 02 - Data Warehouse | Modelagem dimensional, construção de dimensões e tabela fato para análise de vendas | Concluído |
+| 03 - Apache Airflow | Orquestração de pipeline ETL de vendas, integrado ao Data Warehouse | Concluído |
+| 04 - Análise de Dados | Consultas SQL, indicadores e análise de dados | Planejado |
+| 05 - Cloud | Aplicação de conceitos de Engenharia de Dados em nuvem | Planejado |
 
 ## Objetivo
 
-Desenvolver soluções práticas de Engenharia de Dados, aplicando boas práticas de programação, organização, documentação, versionamento e processamento de dados.
+Desenvolver soluções práticas de Engenharia de Dados, aplicando boas práticas de programação, modelagem de dados, automação, documentação, versionamento e processamento de informações.
 
 ## Autor
 
-Alison Angelo
+**Alison Angelo**
 
 GitHub: https://github.com/alisonangelogs-wq

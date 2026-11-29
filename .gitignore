@@ -42,3 +42,6 @@ logs/
 
 # Logs
 **/logs/
+
+# Dados intermediários gerados pelo Airflow
+/projetos/03-orquestracao-airflow/data/
