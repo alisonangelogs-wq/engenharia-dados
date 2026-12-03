@@ -26,7 +26,7 @@ Os projetos são desenvolvidos de forma incremental, com foco em aprendizado pr�
 | 01 - Pipeline ETL | Extração, transformação e carga de dados de controle de jornada com Python e PostgreSQL | Concluído |
 | 02 - Data Warehouse | Modelagem dimensional, construção de dimensões e tabela fato para análise de vendas | Concluído |
 | 03 - Apache Airflow | Orquestração de pipeline ETL de vendas, integrado ao Data Warehouse | Concluído |
-| 04 - Análise de Dados | Consultas SQL, indicadores e análise de dados | Planejado |
+| 04 - Análise de Dados | Consultas SQL, indicadores e análise de dados | Concluído |
 | 05 - Cloud | Aplicação de conceitos de Engenharia de Dados em nuvem | Planejado |
 
 ## Objetivo
