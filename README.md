@@ -27,7 +27,7 @@ Os projetos são desenvolvidos de forma incremental, com foco em aprendizado pr�
 | 02 - Data Warehouse | Modelagem dimensional, construção de dimensões e tabela fato para análise de vendas | Concluído |
 | 03 - Apache Airflow | Orquestração de pipeline ETL de vendas, integrado ao Data Warehouse | Concluído |
 | 04 - Análise de Dados | Consultas SQL, indicadores e análise de dados | Concluído |
-| 05 - Business Intelligence com Power BI | Desenvolvimento de dashboard interativo integrado ao Data Warehouse PostgreSQL | Em desenvolvimento |
+| 05 - Business Intelligence com Power BI | Desenvolvimento de dashboard interativo integrado ao Data Warehouse PostgreSQL | Concluído |
 | 06 - Cloud | Aplicação de conceitos de Engenharia de Dados em nuvem | Planejado |
 
 ## Objetivo
